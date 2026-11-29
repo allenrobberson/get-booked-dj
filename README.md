@@ -16,17 +16,18 @@ Created for **ChunkieBeatz (Allen Robberson)**, bass/dubstep DJ and founder of *
 5. [Step 2: Load START_HERE.md into an AI (copy-paste prompts)](#5-step-2-load-start_heremd-into-an-ai-copy-paste-prompts)
 6. [Step 3: The interview](#6-step-3-the-interview)
 7. [Step 4: Venue-type styles](#7-step-4-venue-type-styles)
-8. [Step 5: Build your lead list](#8-step-5-build-your-lead-list)
-9. [Step 6: Connect Gmail](#9-step-6-connect-gmail)
-10. [Step 7: Preview and send (dry run first, then real)](#10-step-7-preview-and-send-dry-run-first-then-real)
-11. [Daily limits and warm-up](#11-daily-limits-and-warm-up)
-12. [Follow-up cadence](#12-follow-up-cadence)
-13. [Tracking stages](#13-tracking-stages)
-14. [When someone replies](#14-when-someone-replies)
-15. [Legal basics (CAN-SPAM and more)](#15-legal-basics-can-spam-and-more)
-16. [FAQ and troubleshooting](#16-faq-and-troubleshooting)
-17. [File map](#17-file-map)
-18. [Credits, license and disclaimer](#18-credits-license-and-disclaimer)
+8. [Step 5: Find venues that fit your sound](#8-step-5-find-venues-that-fit-your-sound)
+9. [Step 6: Build your lead list](#9-step-6-build-your-lead-list)
+10. [Step 7: Connect Gmail](#10-step-7-connect-gmail)
+11. [Step 8: Preview and send (dry run first, then real)](#11-step-8-preview-and-send-dry-run-first-then-real)
+12. [Daily limits and warm-up](#12-daily-limits-and-warm-up)
+13. [Follow-up cadence](#13-follow-up-cadence)
+14. [Tracking stages](#14-tracking-stages)
+15. [When someone replies](#15-when-someone-replies)
+16. [Legal basics (CAN-SPAM and more)](#16-legal-basics-can-spam-and-more)
+17. [FAQ and troubleshooting](#17-faq-and-troubleshooting)
+18. [File map](#18-file-map)
+19. [Credits, license and disclaimer](#19-credits-license-and-disclaimer)
 
 ---
 
@@ -136,16 +137,25 @@ A club email and a corporate email should never read alike. The AI first **class
 
 Each folder has: `01_opener`, `02_followup_1`, `03_followup_2`, `04_followup_3_final`, `05_instagram_dm`. Shared templates (`templates/shared/`): footer, "they replied" responses, fill-in/cover offer, post-gig thank-you/rebook, after-event message, after meeting in person.
 
-## 8. Step 5: Build your lead list
+## 8. Step 5: Find venues that fit your sound
+The interview tells the AI who you are. This step tells it where you actually fit. Load **[VENUE_FINDER.md](VENUE_FINDER.md)** into the same AI (attach it, or paste it) and say:
+
+```text
+Read VENUE_FINDER.md and follow it. Use my profile/dj_profile.yaml. If a field it needs is blank, ask me one question at a time. Search public sources only, score every lead with the Fit Score, and show me the breakdown. Do not invent emails, lineups, or capacities. Mark anything you could not verify. Do not email anyone.
+```
+
+It looks up nights, promoters, collectives, and rooms that match your genre and set length, then scores each one from 0-100 (tier A/B/C). The short why-it-fits note is what the question-first opener will be about. Example venues in that file are labeled NEEDS VERIFICATION. They are not a lead list.
+
+## 9. Step 6: Build your lead list
 Say to your AI:
 ```text
-Build my first lead list. Target venue types: <e.g. nightclubs, bars-lounges, promoters-collectives>. Cities: <e.g. Oakland, Berkeley, San Francisco>. Genres: <your genres>. Use research/LEAD_SOURCES.md. For each lead: classify venue_type, find the named booker or promoter and a public contact, find ONE true personalization hook, score fit 1-5, and add a row to tracker/leads.csv. Don't guess email addresses. Give me 15 high-fit leads first.
+Build my first lead list from the VENUE_FINDER.md rows I kept. Target venue types: <e.g. nightclubs, bars-lounges, promoters-collectives>. Cities: <e.g. Oakland, Berkeley, San Francisco>. Genres: <your genres>. Use research/LEAD_SOURCES.md for any source you have not opened yet. For each lead: classify venue_type, name the booker of that night (not info@), find a public contact, write genre_fit_score, matching_nights, evidence_urls, why_they_fit, and ONE true personalization hook, map the score to fit 1-5, and add a row to tracker/leads.csv. Don't guess email addresses. Give me 15 high-fit leads first.
 ```
-Where leads come from (full list in [research/LEAD_SOURCES.md](research/LEAD_SOURCES.md)): **Resident Advisor** (Bay Area guide), **19hz.info** (free Bay Area event list with organizers), event pages on **Posh/Dice/Shotgun/Eventbrite**, venue websites and Instagram (who's tagged on flyers), **Google Maps** for bars/restaurants/breweries, **LinkedIn** for corporate event planners, wedding directories, and festival submission pages. Quality beats quantity: 10 thoughtful messages beat 100 copy-pastes.
+Where leads come from (procedure in [VENUE_FINDER.md](VENUE_FINDER.md), source notes in [research/LEAD_SOURCES.md](research/LEAD_SOURCES.md)): **Resident Advisor** (city guide and genre listings), **19hz.info** in the Bay Area, **Dice/Shotgun/Posh/Eventbrite**, **Songkick/Bandsintown** for where similar artists played, venue websites and Instagram, **Google Maps** and **Yelp**, local subreddits, SoundCloud/Mixcloud, **LinkedIn** for corporate planners, wedding directories, and festival submission pages. Quality beats quantity: 10 thoughtful messages beat 100 copy-pastes.
 
 **Copy the tracker:** `cp tracker/leads_template.csv tracker/leads.csv` (or import it into Google Sheets). Delete the sample row.
 
-## 9. Step 6: Connect Gmail
+## 10. Step 7: Connect Gmail
 Choose **one**. Full click-by-click steps are in [docs/GMAIL_SETUP.md](docs/GMAIL_SETUP.md). Summary:
 
 ### Option A: Gmail connector in your AI tool (easiest; drafts only)
@@ -166,7 +176,7 @@ Choose **one**. Full click-by-click steps are in [docs/GMAIL_SETUP.md](docs/GMAI
 3. Save it as `scripts/credentials.json`; in `.env` set `SEND_PROVIDER=gmail_api` plus the sender fields.
 4. `python scripts/send_emails.py --auth` (browser sign-in), then the `--test-to` test.
 
-## 10. Step 7: Preview and send (dry run first, then real)
+## 11. Step 8: Preview and send (dry run first, then real)
 This is the daily loop for Options B and C (Option A: the AI makes drafts and you send from Gmail).
 
 1. **Draft:** set leads to `status=qualified` and run
@@ -190,7 +200,7 @@ This is the daily loop for Options B and C (Option A: the AI makes drafts and yo
 
 The script never sends unapproved rows, opted-out contacts, duplicates, or contacts who were already emailed.
 
-## 11. Daily limits and warm-up
+## 12. Daily limits and warm-up
 A new email account that suddenly sends lots of cold mail gets flagged. So the script **ramps up**:
 
 | Days since your first send | Max emails/day |
@@ -203,7 +213,7 @@ A new email account that suddenly sends lots of cold mail gets flagged. So the s
 
 Counts include openers, follow-ups and tests. Allen's inspiration, "up to 30 emails a day," is the **ceiling** you reach after about 4 weeks. Research says to start tiny, keep spam complaints well under 0.3%, use plain text with links (no attachments), set up SPF/DKIM/DMARC on your domain, and send Tue-Thu. If replies drop or emails land in spam, cut volume in half. Details: [research/BEST_PRACTICES.md](research/BEST_PRACTICES.md) section 9.
 
-## 12. Follow-up cadence
+## 13. Follow-up cadence
 Most replies come after a nudge, but too many nudges burn bridges. Default:
 - **Day 0:** question-first opener.
 - **Day ~7:** short follow-up in the same thread (no new links).
@@ -212,15 +222,15 @@ Most replies come after a nudge, but too many nudges burn bridges. Default:
 - **Then pause ~90 days.** Come back with something new.
 Festivals: day 14 and 30, then wait for the next submission window. Fellow DJs: one bump at ~10 days, then just engage. The script flags due follow-ups as `followup_due`; you draft (`render_drafts.py --kind followup_1 --statuses followup_due`), review, approve, send. Stop the moment someone replies.
 
-## 13. Tracking stages
+## 14. Tracking stages
 Everything lives in `tracker/leads.csv` (column guide: [tracker/README.md](tracker/README.md)).
 
 `new` > `researched` > `qualified` > `drafted` > `approved` > `sent` > `followup_due` > `replied` > `in_conversation` > `booked` > `played` > `rebook_ask`
 Ends: `declined`, `no_response_paused`, `opted_out`, `disqualified`.
 
-Also track `warmth` (cold / warm_engaged / met_in_person / referred), `fit_score_1to5`, `personalization_hook`, `next_followup_date`, and real results (fee, draw). After each gig, log what actually happened; real numbers are your best proof next time.
+Also track `warmth` (cold / warm_engaged / met_in_person / referred), `genre_fit_score` (0-100 from [VENUE_FINDER.md](VENUE_FINDER.md)), `matching_nights`, `evidence_urls`, `fit_score_1to5`, `personalization_hook`, `next_followup_date`, and real results (fee, draw). After each gig, log what actually happened; real numbers are your best proof next time.
 
-## 14. When someone replies
+## 15. When someone replies
 1. **Read it yourself.** The AI summarizes and suggests; you decide.
 2. **They answered your question** ("we book through X", "send us a mix"): reply within a day using `templates/shared/reply_after_they_answer.md`. Thank them, use what they said, offer a mix and one small ask.
 3. **"Not right now":** thank them, set a reminder for ~90 days.
@@ -229,7 +239,7 @@ Also track `warmth` (cold / warm_engaged / met_in_person / referred), `fit_score
 6. **"Stop," "no thanks," "unsubscribe":** mark `opt_out=TRUE` right away. Never email again. (This is also the law.)
 7. **They book you:** confirm details in writing, then after the gig send the thank-you/rebook email within 48 hours.
 
-## 15. Legal basics (CAN-SPAM and more)
+## 16. Legal basics (CAN-SPAM and more)
 *General information, not legal advice.*
 - **CAN-SPAM** (US) covers commercial email, including B2B and one-to-one messages. For each email: accurate From/To/Reply-To, no deceptive subject lines, a **valid physical postal address** (street address, USPS-registered PO Box, or registered private mailbox), a clear **opt-out**, and honor opt-outs within **10 business days** (this playbook: same day). No fees or extra steps to opt out. Penalties can be up to about $40,000 *per email*.
 - The footer in `templates/shared/email_footer.md` and the send script handle the address and opt-out line. The script refuses to run without `SENDER_POSTAL_ADDRESS`.
@@ -240,7 +250,7 @@ Also track `warmth` (cold / warm_engaged / met_in_person / referred), `fit_score
 - **Gmail/Yahoo rules:** authenticate your domain, keep spam complaints low.
 Sources: [SOURCES.md](SOURCES.md).
 
-## 16. FAQ and troubleshooting
+## 17. FAQ and troubleshooting
 **Do I have to use Python?** No. With Option A (Gmail connector) the AI makes drafts and you send from Gmail. The scripts are optional helpers.
 
 **The AI wants me to paste my app password.** Don't. Put it only in your local `.env` file. A real assistant never needs it in chat.
@@ -267,11 +277,12 @@ Sources: [SOURCES.md](SOURCES.md).
 
 **Is it OK to email about the question without pitching?** Yes, it's the method. Keep the question genuine, and keep the footer.
 
-## 17. File map
+## 18. File map
 ```
 get-booked-dj/
   README.md                     <- you are here (full guide)
   START_HERE.md                 <- load this into an AI to onboard you (interview, fill templates, connect Gmail)
+  VENUE_FINDER.md               <- after the interview, before the lead list: find nights that fit, score 0-100, name the booker
   AGENT_INSTRUCTIONS.md         <- full system prompt: classify, find, research, qualify, draft, follow up, log
   EPK_CHECKLIST.md              <- what to put in your press kit
   SOURCES.md                    <- all research sources
@@ -294,7 +305,7 @@ get-booked-dj/
     BEST_PRACTICES.md           <- cold email, deliverability, DMs, legal, ethics
     WHAT_OTHER_DJS_DO.md        <- public advice from DJs, promoters, blogs, open-source projects
   tracker/
-    leads_template.csv          <- CRM columns (copy to leads.csv)
+    leads_template.csv          <- CRM columns, including genre_fit_score, matching_nights, evidence_urls (copy to leads.csv)
     README.md                   <- column and status guide
   scripts/
     render_drafts.py            <- fill templates for leads from your profile
@@ -306,7 +317,7 @@ get-booked-dj/
   drafts/  logs/                <- local only (gitignored)
 ```
 
-## 18. Credits, license and disclaimer
+## 19. Credits, license and disclaimer
 - Original work by Allen Robberson (ChunkieBeatz) and contributors, released under the **MIT License**.
 - Inspired by the public ask-first tips shared by DJ/producer kcokoye_ and the public description of his paid "DJ Booking Engine"; **none of his paid material was used or copied.** Research credit to the DJ blogs, promoters, open-source projects and regulators in [SOURCES.md](SOURCES.md).
 - Not legal advice. Venue information changes; verify before you send. You are responsible for the emails you send under your name.

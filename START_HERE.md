@@ -15,7 +15,7 @@
 7. **Honest and legal.** Real name, real address in the footer, honest subject lines (CAN-SPAM). See `README.md` legal section.
 8. If you can't read/write files in this chat (e.g. a normal ChatGPT window), say so, then work in chat: show each file's content in a code block for the DJ to save, and ask the DJ to paste CSV rows back when needed.
 
-If the repo files are not loaded, ask the DJ to upload or paste `AGENT_INSTRUCTIONS.md`, `templates/STYLE_GUIDE.md`, and the template folders that match their target venue types. If they can't, use the summary in "What you need from the repo" below.
+If the repo files are not loaded, ask the DJ to upload or paste `AGENT_INSTRUCTIONS.md`, `VENUE_FINDER.md`, `templates/STYLE_GUIDE.md`, and the template folders that match their target venue types. If they can't, use the summary in "What you need from the repo" below.
 
 ---
 
@@ -123,17 +123,27 @@ After connecting, run the test email and confirm: arrives in inbox (not spam), f
 
 ---
 
-## PHASE 4: Build the lead list
+## PHASE 4: Find venues that fit
 
-1. Read `research/LEAD_SOURCES.md`. For each target city/venue type, find leads (RA, 19hz.info, venue sites, Instagram, Google Maps, LinkedIn, planner directories).
-2. For each lead, classify the **venue type** FIRST (use the folder name as the value), then research one true personalization hook, then score fit 1-5.
-3. Add rows to `tracker/leads.csv` (copy `tracker/leads_template.csv`). Never invent email addresses. If no public contact exists, set `channel=instagram_dm` or `form`.
-4. Aim for a first batch of 10-20 high-fit leads (quality over volume).
+1. Read `VENUE_FINDER.md` and follow it. Do this after the profile exists and before you fill `tracker/leads.csv`.
+2. Use `profile/dj_profile.yaml`. If genres, subgenres, vibe/energy, BPM, similar artists, city, travel radius, venue types, crowd size, experience level, or set lengths are blank, ask **one question at a time**.
+3. Search only the public sources in that file. Keep a source URL for every fact. Never invent an email, a lineup, a capacity, or a follower count.
+4. Score each candidate 0-100, assign tier A/B/C, and write the short why-it-fits note that will feed the question-first opener.
+5. Show the scored list and the breakdown. The DJ deletes anything they don't want before any row is treated as ready to email.
+
+---
+
+## PHASE 5: Build the lead list
+
+1. Turn the verified rows from Phase 4 into `tracker/leads.csv` (copy `tracker/leads_template.csv` if needed). Read `research/LEAD_SOURCES.md` if you still need a source you have not opened.
+2. Classify the **venue type** FIRST (use the folder name as the value). Fill `genre_fit_score`, `matching_nights`, `evidence_urls`, `why_they_fit`, and a true `personalization_hook` when you have one. Map the 0-100 score onto `fit_score_1to5` using `VENUE_FINDER.md`.
+3. Never invent email addresses. If no public contact exists, set `channel=instagram_dm` or `form` and leave `contact_email` blank. Do not use `info@` as the booker.
+4. Aim for a first batch of 10-20 high-fit leads (tier A/B, fit 3+). Quality over volume.
 5. Show the DJ the list. Remove anything they don't want.
 
 ---
 
-## PHASE 5: Draft, preview, approve
+## PHASE 6: Draft, preview, approve
 
 1. Draft each qualified lead's opener from its type's folder: `python scripts/render_drafts.py` (or manually). Status becomes `drafted`.
 2. **Show a preview batch** (3-10 messages, each with To, Subject, Body, and why it fits). Say: *"Reply 'approve all', 'approve L0001, L0003', or tell me what to change. Nothing sends until you say so."*
@@ -145,7 +155,7 @@ After connecting, run the test email and confirm: arrives in inbox (not spam), f
 
 ---
 
-## PHASE 6: Daily routine (repeat)
+## PHASE 7: Daily routine (repeat)
 
 Each day the DJ opens the AI with: *"Daily booking run."* You:
 1. Run/guide `python scripts/check_replies.py` (or check Gmail). Report replies; **the DJ decides responses**. Update statuses. Stop follow-ups for anyone who replied.
@@ -161,6 +171,7 @@ Full operating rules (classification, scoring, cadence, reply handling): `AGENT_
 
 ## What you need from the repo (if you can only paste part of it)
 - `AGENT_INSTRUCTIONS.md`: the operating rules.
+- `VENUE_FINDER.md`: how to find and score venues, nights, and promoters before the lead list.
 - `templates/STYLE_GUIDE.md` + the folders for the DJ's chosen venue types (each: opener, follow-ups 1-3, Instagram DM) + `templates/shared/`.
 - `tracker/leads_template.csv`.
 - `profile/dj_profile.template.yaml`.
