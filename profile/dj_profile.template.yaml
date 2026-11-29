@@ -1,0 +1,57 @@
+# DJ profile - answers collected by START_HERE.md.
+# Save your filled copy as profile/dj_profile.yaml (gitignored). Format: flat "key: value" lines, quote values containing a colon.
+# Lists are comma-separated text. Leave a value empty if unknown - the AI must ask, never invent.
+
+# --- Identity ---
+legal_name: ""
+dj_name: ""
+collective_name: ""
+collective_description: ""        # e.g. "a community of 50+ Bay Area DJs across house, tech house, bass and disco house"
+home_city: ""
+home_area_zip: ""
+target_cities: ""
+travel_radius: ""
+voice_notes: "warm, short, plain English"
+
+# --- Sound & gear ---
+primary_genres: ""
+other_genres: ""
+bpm_range: ""
+dj_software: ""
+gear_owned: ""
+gear_needed_from_venue: ""
+set_types: ""                     # warm-up, peak, closing, B2B, corporate, private
+
+# --- Proof ---
+mix_link: ""
+warmup_mix_link: ""
+peak_mix_link: ""
+live_clip_link: ""
+epk_link: ""
+instagram_handle: ""
+soundcloud_url: ""
+other_socials: ""
+follower_stats: ""                # e.g. "IG 2.1k, SoundCloud 800"
+past_venues: ""
+recent_gig: ""
+crowd_draw: ""                    # real, verifiable number/line only
+references: ""                    # names OK to share, with permission
+insurance_clause: ""              # e.g. ", and certificate of insurance details on request" ONLY if true; else empty
+
+# --- Business ---
+rate_notes: ""                    # shared only when asked
+min_rate_corporate_private: ""
+availability_notes: ""
+booking_calendar_link: ""
+
+# --- Contact & compliance ---
+booking_email: ""
+phone: ""
+sender_postal_address: ""         # CAN-SPAM: street address, USPS PO Box, or registered private mailbox
+signature: ""
+
+# --- Outreach plan ---
+target_venue_types: ""            # nightclubs, bars-lounges, promoters-collectives, festivals, corporate-planners, private-wedding-planners, breweries-restaurants, fellow-djs
+daily_send_limit: "25"            # opener + follow-ups combined; script hard cap is 30
+send_days: "Tue,Wed,Thu"
+sending_method: ""                # gmail_drafts_via_connector | gmail_api | smtp_app_password

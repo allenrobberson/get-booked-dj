@@ -1,0 +1,27 @@
+# Real lead data, drafts and secrets stay on your machine, never in the repo
+data/
+drafts/
+sent/
+tracker/leads.csv
+tracker/*.local.csv
+.env
+.env.*
+*.key
+*.pem
+credentials*.json
+token*.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Personal profile, credentials, logs (never commit)
+profile/dj_profile.yaml
+profile/dj_profile.md
+profile/*.local.*
+scripts/credentials.json
+scripts/token*.json
+logs/
