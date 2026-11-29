@@ -78,6 +78,13 @@ Research compiled Nov 28, 2026. Citations in `research/*.md`, `EPK_CHECKLIST.md`
 | S20 | CCPA and cold email: https://smirnovartem.com/blog/ccpa-b2b-cold-email ; https://ken.so/cold-email-laws/ccpa-cpra ; California AG https://oag.ca.gov/privacy/ccpa ; CPPA https://cppa.ca.gov/pdf/business_comply | California privacy |
 **Not legal advice.** Confirm with a lawyer if sending at scale.
 
+## Genre list
+| ID | Source | Used for |
+|---|---|---|
+| S56 | IMS Business Report 2025/26 (Beatport top-genre ranking) - https://research.spbstu.ru/userfiles/files/ims_ibiza_electronic_music_business_report_2026_(35_pgs).pdf | Evidence for the top EDM genres list in `research/GENRES.md` |
+| S57 | Billboard, "7 Takeaways From the 2026 IMS Business Report" - https://www.billboard.com/lists/ims-ibiza-2026-ims-business-report-key-takeaways-streaming/ | Beatport top 10 genres (tech house #1 ... progressive house #10) |
+| S58 | Beatportal, "Top-Selling Tracks, Artists, and Labels of 2026 (Mid-Year Review)" - https://www.beatportal.com/articles/1489584-the-top-selling-tracks-artists-and-labels-of-2026-mid-year-review ; Time To House - https://timetohouse.com/en/articles/tech-house-beatport-2026-afro-house | 2026 trends and Beatport's genre categories (Afro house, UK garage, bass house, etc.). The final top-10 list is a judgment call, not Beatport's exact ranking |
+
 ## About the Stan Store product and kcokoye's public material
 | ID | Source | Used for |
 |---|---|---|

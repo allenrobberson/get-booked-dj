@@ -14,8 +14,11 @@ travel_radius: ""
 voice_notes: "warm, short, plain English"
 
 # --- Sound & gear ---
-primary_genres: ""
-other_genres: ""
+primary_genre: ""                 # ONE genre, from the pick list in START_HERE.md / research/GENRES.md (e.g. "dubstep")
+genres_played: ""                 # all picks, comma-separated, exact names from the list
+genres_if_asked: ""               # picks you can play on request but don't want searched as booking targets
+private_event_genres: ""          # picks you'd play at weddings, corporate and bar events
+other_genres: ""                  # your "Other" write-in genres/subgenres not on the list
 bpm_range: ""
 dj_software: ""
 gear_owned: ""

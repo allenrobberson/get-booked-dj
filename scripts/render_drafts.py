@@ -63,6 +63,10 @@ def build_context(profile, row):
         "booking_email": profile.get("booking_email", ""),
         "insurance_clause": profile.get("insurance_clause", ""),
     })
+    genre = (profile.get("primary_genre") or "").strip()
+    if genre:
+        ctx["primary_genre"] = genre.lower()
+        ctx["a_genre_dj"] = f"{'an' if genre[0].lower() in 'aeiou' else 'a'} {genre.lower()} DJ"
     ctx.update(parse_extra_vars(row.get("extra_vars", "")))
     return ctx
 

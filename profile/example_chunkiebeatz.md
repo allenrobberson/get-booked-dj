@@ -16,8 +16,11 @@ For a public repo, keep this file generic; put private details only in `profile/
 - Travel radius: {{e.g. Bay Area-wide, up to 60 miles}}
 
 ## Sound
-- Primary genre: dubstep / bass
-- Also plays: {{e.g. bass house, riddim, halftime, DnB - edit to what is true}}
+- `primary_genre`: dubstep (pick list: `research/GENRES.md`; Allen picks the rest)
+- `genres_played`: dubstep + {{other picks from the genre pick list, e.g. riddim, bass house / future bass, drum & bass - edit to what is true}}
+- `genres_if_asked`: {{picks he'll play on request but doesn't want searched}}
+- `private_event_genres`: {{picks for weddings / corporate / bars}}
+- `other_genres`: {{write-ins / subgenres}}
 - BPM range per genre: dubstep 140 (halftime feel); {{other ranges}}
 - Software / gear: Rekordbox; {{controller or CDJ-3000 experience}}
 - Set types available: warm-up, peak, closing, B2B, corporate background/dance, private party

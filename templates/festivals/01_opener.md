@@ -5,7 +5,7 @@
 **Target length:** 110-150 words
 
 **Subject options**
-- Booking inquiry - ChunkieBeatz, bass/dubstep, {{year}} season
+- Booking inquiry - ChunkieBeatz, {{primary_genre}}, {{year}} season
 - {{festival_name}} {{year}} - local bass artist
 - Question about {{festival_name}} artist submissions
 
@@ -14,7 +14,7 @@
 ```
 Hello {{contact_first_name}},
 
-I'm Allen Robberson, performing as ChunkieBeatz, a bass/dubstep DJ based in Oakland, CA and founder of FUSE Collective, a community of 50+ Bay Area DJs.
+I'm Allen Robberson, performing as ChunkieBeatz, {{a_genre_dj}} based in Oakland, CA and founder of FUSE Collective, a community of 50+ Bay Area DJs.
 
 I'm reaching out about {{festival_name}} {{year}}. {{personal_hook}}
 

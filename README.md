@@ -111,9 +111,9 @@ Read https://raw.githubusercontent.com/allenrobberson/get-booked-dj/main/START_H
 After setup, paste `AGENT_INSTRUCTIONS.md` as the system prompt / custom instructions, upload your `profile/dj_profile.yaml` and `tracker/leads.csv`, and each day say: **"Daily booking run."**
 
 ## 6. Step 3: The interview
-The AI asks about 38 short questions, one at a time, in six groups:
+The AI asks about 45 short questions, one at a time, in six groups:
 1. **Identity:** legal name, DJ name, collective (FUSE), city, travel radius, your voice.
-2. **Sound and gear:** genres, BPM, Rekordbox, equipment, set types.
+2. **Sound and gear:** pick your genres from a list (top 10 EDM genres, 20+ other club/concert/event genres, plus "Other"), choose one primary genre, then BPM, Rekordbox, equipment, set types.
 3. **Proof:** mix links, EPK, Instagram, SoundCloud, past venues, recent gig, crowd draw (true numbers only), references, insurance (yes/no).
 4. **Business:** rates (shared only when asked), availability, calendar link.
 5. **Contact and compliance:** booking email, phone, **mailing address**, signature.
@@ -301,6 +301,7 @@ get-booked-dj/
     shared/                     <- footer, reply_after_they_answer, fill_in_availability,
                                    post_gig_thank_you_rebook, after_event_message, after_meeting_in_person
   research/
+    GENRES.md                   <- genre pick list (top 10 EDM + other genres) and genre families
     LEAD_SOURCES.md             <- where to find leads (RA, 19hz, Posh/Dice, Google Maps, LinkedIn...)
     BEST_PRACTICES.md           <- cold email, deliverability, DMs, legal, ethics
     WHAT_OTHER_DJS_DO.md        <- public advice from DJs, promoters, blogs, open-source projects

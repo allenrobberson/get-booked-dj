@@ -16,7 +16,7 @@ Hi {{contact_first_name}},
 
 {{personal_hook}}
 
-I'm Allen (ChunkieBeatz), a bass/dubstep DJ in Oakland. I started FUSE Collective, a community of 50+ Bay Area DJs, so I know how hard it is to program a night people actually show up for.
+I'm Allen (ChunkieBeatz), {{a_genre_dj}} in Oakland. I started FUSE Collective, a community of 50+ Bay Area DJs, so I know how hard it is to program a night people actually show up for.
 
 Quick question: how do you usually find artists for {{night_name}}, and is there a sound or slot you could use more of? Also happy to share ideas, since FUSE has a lot of DJs across house, tech house, bass and disco house.
 

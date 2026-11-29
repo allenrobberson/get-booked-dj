@@ -16,9 +16,9 @@ Hi {{contact_first_name}},
 
 {{personal_hook}}
 
-I'm Allen (ChunkieBeatz), a dubstep/bass DJ out of East Oakland and founder of FUSE Collective, 50+ Bay Area DJs across house, tech house, bass and disco house.
+I'm Allen (ChunkieBeatz), {{a_genre_dj}} out of East Oakland and founder of FUSE Collective, 50+ Bay Area DJs across house, tech house, bass and disco house.
 
-Quick question, since I know you get pitched a lot: how do you source artists for {{night_name}}? Anything you're short on right now, like a warm-up for the bass-heavy nights?
+Quick question, since I know you get pitched a lot: how do you source artists for {{night_name}}? Anything you're short on right now, like a warm-up or a particular sound?
 
 Appreciate your time.
 

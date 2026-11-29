@@ -25,8 +25,11 @@ Read `profile/dj_profile.yaml` (the private file `START_HERE.md` writes; the bla
 
 | Need | Read this key | If it is blank, ask |
 |---|---|---|
-| Genres they want to be booked for | `primary_genres` | "Which genres should I look for on lineups?" |
-| Subgenres | detail inside `primary_genres`, plus `other_genres` | "Which subgenres count as a real fit, and which are only 'I can play this if asked'?" Keep wedding/corporate styles out of the club search unless they are the target. |
+| Primary genre (the one genre to search first) | `primary_genre` | "Which ONE genre do you most want to be booked for?" Use the pick list in `START_HERE.md` / `research/GENRES.md` (names must match). |
+| Genres they play | `genres_played` | "Which genres from the pick list do you play well?" Show List 1 (top 10 EDM) and List 2 (other genres) from `research/GENRES.md` and let them pick several. |
+| Genres to search for | `genres_played` minus `genres_if_asked`, plus `other_genres` | "Which of these can you play if asked but don't want me searching for as booking targets?" Search only `primary_genre` and the other target genres. Keep `genres_if_asked` out of club searches. |
+| Subgenres | `other_genres` (the "Other" write-in) | "Which subgenres count as a real fit, and which are only 'I can play this if asked'?" |
+| Wedding/corporate/bar styles | `private_event_genres` | Use only for `corporate-planners`, `private-wedding-planners`, `bars-lounges` and `breweries-restaurants` searches. Keep these styles out of the club search unless they are the target. |
 | Vibe / energy | (not a profile field) | "Peak-time, warm-up, lounge, daytime, or festival? Any energy you want to avoid?" |
 | BPM range | `bpm_range` | "BPM range for each genre?" |
 | Similar artists / reference DJs | (not a profile field; `references` is people who vouch, not sound-alikes) | "Name 3-8 artists or local DJs whose gigs I should trace. Only people whose sound you actually want to be next to." Never invent this list. |
@@ -103,7 +106,7 @@ Check:
 
 Write one evidence line per check that you could verify, each with its URL. If the last 6 months show a different genre, the lead is a poor fit even if the venue is famous. Say so and move on.
 
-Adjacent genres (example: drum and bass when the DJ plays dubstep) can score partial genre points. They are not a full match. The why-it-fits note must say "adjacent" so the opener does not pretend it is the same night.
+Adjacent genres are the ones in the **same family** as the DJ's `primary_genre` in the family table in `research/GENRES.md` (example: drum and bass or riddim when the DJ's primary genre is dubstep; tech house when it is house). They can score partial genre points. They are not a full match. A genre in a different family (example: country night for a dubstep DJ) is a poor fit for a club search. The why-it-fits note must say "adjacent" so the opener does not pretend it is the same night. Any genre in the DJ's `genres_if_asked` never counts as a target match.
 
 ---
 
@@ -113,7 +116,7 @@ Score integers. Show the breakdown. Add the five parts, then subtract red flags.
 
 | Part | Points | How to award |
 |---|---|---|
-| Genre match | 0-35 | **35** the DJ's subgenre is on flyers or lineups in the last 6 months. **24** same family, clearly adjacent (bass night but a different subgenre). **12** broad "electronic" or mixed, and the DJ's sound would not surprise the room. **0** other genre, open-format with no evidence, or no evidence. |
+| Genre match | 0-35 | **35** the DJ's subgenre is on flyers or lineups in the last 6 months. **24** same family as `primary_genre` per `research/GENRES.md`, clearly adjacent (bass night but a different subgenre). **12** broad "electronic" or mixed, and the DJ's sound would not surprise the room. **0** other genre, open-format with no evidence, or no evidence. |
 | Recency of matching events | 0-20 | **20** a matching bill in the last 90 days. **12** matching bill in months 3-6. **5** last match is 6-12 months ago. **0** nothing you can point to. |
 | Capacity vs this DJ's draw | 0-15 | **15** the room is about the size of crowds this DJ has actually played or brought, or one step up **and** they use local openers. **8** bigger room, but real local opener slots exist. **3** national headliners only, no local slot you can see. **0** wrong scale. If `crowd_draw` is unknown, cap this part at **7** and write "draw unknown." |
 | Openness to local / new talent | 0-15 | **15** recent bills include local openers or residents at this DJ's level. **8** mixed local and touring. **3** a public submission form or a stated "we listen to demos," but bills are all touring. **0** closed roster, or you cannot tell. |
@@ -256,7 +259,7 @@ The opener that uses the note is the venue type's `01_opener.md` (question first
 **NEEDS VERIFICATION.** This section shows the shape of a finished pass for a dubstep/bass DJ based in Oakland who will play San Francisco and the East Bay (the same picture as `profile/example_chunkiebeatz.md`: ChunkieBeatz / Allen Robberson, FUSE Collective). The venue **names** below are already listed as starting points in `research/LEAD_SOURCES.md`. Lineups, nights, scores, capacities, and contacts in the worked example are **not live research**. Do not copy them into `tracker/leads.csv`. Do not email them. Re-open the URLs and rescore.
 
 ### Sound card used for the demo
-- Genres: dubstep / bass. Subgenres: **ask** (the example profile leaves riddim, halftime, bass house, and drum and bass blank).
+- `primary_genre`: dubstep. `genres_played` and `other_genres` (riddim, halftime, bass house / future bass, drum & bass are in the pick list): **ask**, do not assume.
 - BPM: dubstep around 140 with a halftime feel. Other ranges: **ask**.
 - Vibe: **ask** (peak-time club vs warm-up). Do not assume peak-time.
 - Similar artists: **none on file.** Ask before tracing Songkick. Do not pick famous dubstep names on the DJ's behalf.

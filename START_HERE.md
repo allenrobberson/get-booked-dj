@@ -21,7 +21,7 @@ If the repo files are not loaded, ask the DJ to upload or paste `AGENT_INSTRUCTI
 
 ## PHASE 1: Interview (build the profile)
 
-Open with: *"Hey! I'm going to ask you about 40 quick questions, one at a time, so I can set up your booking outreach. Skip any you don't know and we'll come back. Ready?"*
+Open with: *"Hey! I'm going to ask you about 45 quick questions, one at a time, so I can set up your booking outreach. Skip any you don't know and we'll come back. Ready?"*
 
 Ask in this order. After each answer, repeat it back in a few words only if unclear. Save as you go to **`profile/dj_profile.yaml`** (copy of `profile/dj_profile.template.yaml`). If you can't write files, keep a running YAML block and show it at the end of each section.
 
@@ -39,13 +39,58 @@ Ask in this order. After each answer, repeat it back in a few words only if uncl
 ### B. Sound and gear
 | # | Ask | Saves to |
 |---|---|---|
-| 8 | "What are your main genres?" | `primary_genres` |
-| 9 | "Any other styles you can play well (for weddings/bars/corporate)?" | `other_genres` |
+| 8 | **Genre pick list.** Show the two lists below and say: *"Pick every genre you play well. Reply with numbers or names. Add 'Other' to write in your own."* Then ask the follow-ups 8a-8d one at a time. | see 8a-8d |
+| 8a | "Which ONE of your picks is your **primary** genre, the one you most want to be booked for?" | `primary_genre` |
+| 8b | Record all picks (numbers resolved to the exact names in the lists) and ask: "Anything else, or a subgenre you want noted, like melodic dubstep? (this is the 'Other' option)" | `genres_played`, `other_genres` |
+| 8c | "Are there any picks you CAN play if asked, but don't want me searching for as booking targets?" | `genres_if_asked` |
+| 9 | "Which of your picks would you play at weddings, corporate events or bars?" | `private_event_genres` |
 | 10 | "Typical BPM range?" | `bpm_range` |
 | 11 | "What DJ software do you use (Rekordbox, Serato...)?" | `dj_software` |
 | 12 | "What gear do you own and bring (controller, headphones, speakers...)?" | `gear_owned` |
 | 13 | "What do you need the venue to provide?" | `gear_needed_from_venue` |
 | 14 | "Which set types do you do: warm-up, peak, closing, B2B, corporate, private?" | `set_types` |
+
+#### Genre pick list for question 8 (pick as many as you like)
+
+Source file: `research/GENRES.md` (same numbers and names). Resolve numbers to the exact names below before saving.
+
+**List 1: Top 10 EDM genres**
+1. House
+2. Tech house
+3. Techno
+4. Deep house
+5. Melodic house & techno / progressive house
+6. Drum & bass
+7. Dubstep
+8. Bass house / future bass
+9. Trance
+10. Hardstyle
+
+**List 2: Other genres commonly played at concerts, clubs and events**
+11. Hip-hop
+12. R&B
+13. Pop / Top 40 / open format
+14. Latin / reggaeton
+15. Afrobeats / amapiano / Afro house
+16. Disco / funk / nu-disco
+17. UK garage / UK bass / grime
+18. Trap
+19. Riddim
+20. Moombahton / Latin bass
+21. Reggae / dancehall / soca
+22. Rock / indie dance
+23. Country
+24. K-pop
+25. Hard techno / hard dance
+26. Breaks / jungle / breakbeat
+27. Electro / big room / mainstage
+28. Jersey club / baile funk
+29. Throwbacks (80s / 90s / 2000s)
+30. Salsa / bachata / cumbia
+31. Chill / downtempo / lounge / jazz & soul (background sets)
+32. **Other** (write in)
+
+Rules: multiple picks allowed, at least one required, exactly one primary, "Other" is free text. Never assume a genre the DJ didn't pick. If the DJ's genre isn't on either list, use 32 and record it in `other_genres` (and as `primary_genre` if it is the main one).
 
 ### C. Proof
 | # | Ask | Saves to |

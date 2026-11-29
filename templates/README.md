@@ -33,4 +33,4 @@ templates/
 6. Links only, no attachments. Save to `drafts/` for human approval. The AI never sends.
 
 ## Placeholders
-`{{venue_name}}` `{{night_name}}` `{{contact_first_name}}` `{{promoter_name}}` `{{festival_name}}` `{{company_name}}` `{{event_type}}` `{{day_of_week}}` `{{season}}` `{{year}}` `{{next_year}}` `{{city}}` `{{personal_hook}}` `{{new_value_line}}` `{{mix_link}}` `{{epk_link}}` `{{recent_gig}}` `{{date_window}}` `{{first_contact_date}}` `{{insurance_clause}}` `{{other_artist}}` `{{booking_email}}` `{{phone}}` `{{sender_postal_address}}` `{{ig_handle}}` `{{event_date}}` `{{meeting_date}}`
+`{{venue_name}}` `{{night_name}}` `{{contact_first_name}}` `{{promoter_name}}` `{{festival_name}}` `{{company_name}}` `{{event_type}}` `{{day_of_week}}` `{{season}}` `{{year}}` `{{next_year}}` `{{city}}` `{{primary_genre}}` `{{a_genre_dj}}` `{{personal_hook}}` `{{new_value_line}}` `{{mix_link}}` `{{epk_link}}` `{{recent_gig}}` `{{date_window}}` `{{first_contact_date}}` `{{insurance_clause}}` `{{other_artist}}` `{{booking_email}}` `{{phone}}` `{{sender_postal_address}}` `{{ig_handle}}` `{{event_date}}` `{{meeting_date}}`

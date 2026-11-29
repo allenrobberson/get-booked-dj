@@ -11,7 +11,7 @@ Common to all types: question-first openers, one genuine personalization hook, l
 | Nightclubs | `nightclubs/` | Nightlife-savvy, casual, short | 60-85 words | Plain, names the night: "Question about {{night_name}}" | Their night + your genre/BPM fit | Draw number (if true), 1 mix after reply | "How do you source openers?" then a warm-up/slot | Tue-Thu afternoon; FU day 7/14/28 |
 | Bars & lounges | `bars-lounges/` | Friendly, neighborly, practical | 70-95 | Benefit-led: "Idea for your slow nights" | What's in it for the owner: a fuller slow night | Crowd you bring, vibe-appropriate mix | Low-key trial night | Visit first; email Tue-Thu 1-4pm; FU day 5-7/14/28 |
 | Promoters & collectives | `promoters-collectives/` | Peer-to-peer, scene-literate, collaborative | 60-90 | Direct, about their brand: "How do you find artists for {{night_name}}?" | Respect for their brand + a real question | FUSE as a resource, draw line | Learn how they book; collab idea | Tue-Thu; DM ok; FU day 7/14/28 |
-| Festivals | `festivals/` | Professional, structured, factual | 110-150 | Formal: "Booking inquiry - ChunkieBeatz, bass/dubstep, {{year}} season" | Who you are + the festival's process question | One set + EPK page, audience you can bring | "Where should I submit?" / slot types | 6-12 months ahead; follow their form; FU day 14/30 |
+| Festivals | `festivals/` | Professional, structured, factual | 110-150 | Formal: "Booking inquiry - ChunkieBeatz, {{primary_genre}}, {{year}} season" | Who you are + the festival's process question | One set + EPK page, audience you can bring | "Where should I submit?" / slot types | 6-12 months ahead; follow their form; FU day 14/30 |
 | Corporate planners | `corporate-planners/` | Polished, formal, businesslike, no slang | 90-120 | Professional: "Entertainment vendors for {{event_type}}" | Reliability, early sound check, pro gear | References, insurance (only if real), sample mix on request | Vendor/onboarding process or 15-min call | Tue-Thu 9-11am; 6-12 weeks ahead; FU ~day 7/14/30 |
 | Private & wedding planners | `private-wedding-planners/` | Warm, service-minded, polished-friendly | 85-115 | Soft question: "Do you work with DJs for {{event_type}}?" | Ease, flexibility with requests, guest experience | Short mix for mixed-age floor, references | "Open to adding DJs to your vendor list?" | Weekdays 9am-12pm; 6-12+ months ahead; FU day 7/14/30 |
 | Breweries & restaurants | `breweries-restaurants/` | Relaxed, community, hospitality-aware | 70-95 | Daytime-flavored: "Weekend music idea for {{venue_name}}" | Their space + a vibe that supports service | Easy-going mix, tasteful volume | Short afternoon/brunch trial | Tue-Thu 2-4pm; FU day 7/14/28 |
@@ -25,7 +25,7 @@ Timing windows are working heuristics distilled from DJ-booking guides (Tue-Thu 
 - **Tone:** Short, confident, nightlife-fluent. Use their vocabulary ("opener", "warm-up", "the room"). No corporate phrasing.
 - **Length:** 60-85 words, 3 short paragraphs.
 - **Subject:** Names the night or asks a question: "How does {{venue_name}} book openers?" No hype, no "available for booking".
-- **Lead with:** A true, specific observation about their night/sound, then your lane in one line (dubstep/bass, ~140 BPM; adjust).
+- **Lead with:** A true, specific observation about their night/sound, then your lane in one line (`{{primary_genre}}` and its BPM range from the profile).
 - **Proof:** Draw (only if verifiable), FUSE size. Mix link only after they reply, unless their page requests it.
 - **CTA:** "How do you source artists?" and "anything you're short on?"
 - **Timing:** Tue-Thu early/mid afternoon. Follow-ups day 7, 14 (new value), 28 (close). Pause 90 days after.
@@ -54,7 +54,7 @@ Timing windows are working heuristics distilled from DJ-booking guides (Tue-Thu 
 ## Festivals
 - **Tone:** Professional, structured, factual, still personal.
 - **Length:** 110-150 words; short paragraphs; contains EPK link.
-- **Subject:** Formal: "Booking inquiry - ChunkieBeatz, bass/dubstep, {{year}} season".
+- **Subject:** Formal: "Booking inquiry - ChunkieBeatz, {{primary_genre}}, {{year}} season".
 - **Lead with:** Name, genre, city, and what you're asking (their submission process).
 - **Proof:** One set, EPK page, the local audience you can bring, FUSE collective.
 - **CTA:** "Where/how should I be considered?" and name realistic slot types (early day, side stage).
@@ -69,7 +69,7 @@ Timing windows are working heuristics distilled from DJ-booking guides (Tue-Thu 
 - **Proof:** References, sample mix, insurance/COI and W-9 ONLY if the human confirms they exist; gear list.
 - **CTA:** Ask about the vendor/onboarding process, or offer a 15-minute call.
 - **Timing:** Tue-Thu 9-11am; 6-12 weeks ahead (holiday season books earlier). Follow-ups after about day 7 (5 business days), 14, 30.
-- **Avoid:** Nightlife tone, bass/dubstep emphasis, casual DMs as the first channel, claiming credentials Allen doesn't hold.
+- **Avoid:** Nightlife tone, genre-heavy emphasis, casual DMs as the first channel, claiming credentials Allen doesn't hold.
 
 ## Private & Wedding Planners
 - **Tone:** Warm, helpful, polished. Emphasize being easy to work with.

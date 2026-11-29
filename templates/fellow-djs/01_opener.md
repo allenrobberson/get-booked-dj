@@ -16,7 +16,7 @@ Hey {{other_artist}},
 
 {{personal_hook}}
 
-I'm Allen (ChunkieBeatz), a bass/dubstep DJ in Oakland and founder of FUSE Collective. We're 50+ Bay Area DJs and I like knowing who's doing good things in the scene.
+I'm Allen (ChunkieBeatz), {{a_genre_dj}} in Oakland and founder of FUSE Collective. We're 50+ Bay Area DJs and I like knowing who's doing good things in the scene.
 
 No ask here. Just wanted to say hi and see if you'd want to swap mixes or grab coffee sometime. And if you ever need someone to step in, or want to B2B, I'm around.
 
