@@ -66,13 +66,13 @@ Tip from the research: the question email works best when you've also shown up i
 
 ## 4. Step 1: Get the repo
 **Easiest (no coding): download it.**
-1. Open the repo page on GitHub (`https://github.com/allenrobberson/dj-booking-engine`; if you made your own copy, use that URL).
+1. Open the repo page on GitHub (`https://github.com/allenrobberson/get-booked-dj`; if you made your own copy, use that URL).
 2. Click the green **Code** button > **Download ZIP**.
 3. Unzip it to a folder you'll find again (e.g. Documents/dj-booking-engine).
 
 **Or clone it** (if you use git):
 ```bash
-git clone https://github.com/allenrobberson/dj-booking-engine.git
+git clone https://github.com/allenrobberson/get-booked-dj.git
 cd dj-booking-engine
 ```
 
@@ -102,7 +102,7 @@ Read START_HERE.md in this repo and follow it from Phase 1. Interview me one que
 ### C. An AI that can browse the web (no download needed)
 After the repo is on GitHub, paste:
 ```text
-Read https://raw.githubusercontent.com/allenrobberson/dj-booking-engine/main/START_HERE.md and follow it from Phase 1. Interview me one question at a time. Never send anything without my explicit approval.
+Read https://raw.githubusercontent.com/allenrobberson/get-booked-dj/main/START_HERE.md and follow it from Phase 1. Interview me one question at a time. Never send anything without my explicit approval.
 ```
 (Also have it read `AGENT_INSTRUCTIONS.md` and `templates/STYLE_GUIDE.md` from the same repo.)
 
