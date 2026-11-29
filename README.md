@@ -68,12 +68,12 @@ Tip from the research: the question email works best when you've also shown up i
 **Easiest (no coding): download it.**
 1. Open the repo page on GitHub (`https://github.com/allenrobberson/get-booked-dj`; if you made your own copy, use that URL).
 2. Click the green **Code** button > **Download ZIP**.
-3. Unzip it to a folder you'll find again (e.g. Documents/dj-booking-engine).
+3. Unzip it to a folder you'll find again (e.g. Documents/get-booked-dj).
 
 **Or clone it** (if you use git):
 ```bash
 git clone https://github.com/allenrobberson/get-booked-dj.git
-cd dj-booking-engine
+cd get-booked-dj
 ```
 
 **Make it yours privately:** keep your real leads and profile **out of any public repo**. This is already handled: `tracker/leads.csv`, `profile/dj_profile.yaml`, `.env`, `logs/` and `drafts/` are in `.gitignore`. If you fork the repo, keep it private if you'll store anything personal in it.
@@ -92,7 +92,7 @@ You are my DJ booking assistant. I've attached START_HERE.md (and will paste oth
 4. When it asks for other files (like `AGENT_INSTRUCTIONS.md`, `templates/STYLE_GUIDE.md`, a venue-type folder), open them and paste them in. Tip: Claude Projects and ChatGPT Projects let you upload the whole repo folder once.
 
 ### B. Cursor (or any AI code editor that can see your folder)
-1. In Cursor: **File > Open Folder** and open the `dj-booking-engine` folder.
+1. In Cursor: **File > Open Folder** and open the `get-booked-dj` folder.
 2. Open the AI chat (Agent mode) and paste:
 
 ```text
@@ -269,7 +269,7 @@ Sources: [SOURCES.md](SOURCES.md).
 
 ## 17. File map
 ```
-dj-booking-engine/
+get-booked-dj/
   README.md                     <- you are here (full guide)
   START_HERE.md                 <- load this into an AI to onboard you (interview, fill templates, connect Gmail)
   AGENT_INSTRUCTIONS.md         <- full system prompt: classify, find, research, qualify, draft, follow up, log
